@@ -7,7 +7,7 @@ Move a real prop and watch **BlueCube** follow its position and rotation in the 
 ## First run
 
 1. In Motive, confirm that the calibrated camera system sees your rigid body. Note its streaming ID, enable NatNet streaming and check the selected network interface and transmission mode.
-2. Add the repository root to Unity Hub with Unity **6000.6.4f1**. Open [Spatial Experience Lab](Assets/Scenes/Spatial%20Experience%20Lab.unity).
+2. Add the repository root to Unity Hub with Unity **6000.7.1f1**. Open [Spatial Experience Lab](Assets/Scenes/Spatial%20Experience%20Lab.unity).
 3. Select **Client - OptiTrack**. Set the server and local addresses using the table below. Match the connection type to Motive.
 4. Select **BlueCube** and set **Rigid Body Id** to the streaming ID from step 1. The scene uses `502`. Keep the Streaming Client reference assigned.
 5. Press Play. Slide the prop along one axis, then rotate it in place. The cube should follow both motions. Check a second known point in the room before aligning content to furniture.
